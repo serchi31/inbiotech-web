@@ -10,13 +10,13 @@
   if (fh) fh.textContent = new Date().toLocaleDateString('es-PE', { timeZone: 'America/Lima' });
   // Sin URL de Google Forms configurada, los formularios se reemplazan por contacto directo
   // (así el sitio publicado nunca aparenta recibir datos que no guarda).
-  [['form-contacto', cfg.CONTACTO_URL, 'Por ahora, escríbanos por WhatsApp o al correo y le responderemos.'],
+  [['form-contacto', cfg.CONTACTO_URL, 'Por ahora, escríbanos por WhatsApp o al correo y le responderemos. Usaremos sus datos solo para atender su consulta (ver Política de Privacidad). No solicite medicamentos con receta por este medio.'],
    ['form-reclamos', cfg.RECLAMOS_URL, 'El formulario virtual se está habilitando. Mientras tanto puede presentar su reclamo o queja escribiendo a INBIOTECHPERU@gmail.com o por WhatsApp, indicando nombre, documento, domicilio, detalle y pedido; le enviaremos la constancia por el mismo medio.']
   ].forEach(function (x) {
     var f = document.getElementById(x[0]);
     if (f && !x[1]) {
       var d = document.createElement('div'); d.className = 'card';
-      d.innerHTML = '<p></p><p><a class="btn" href="https://wa.me/51922226349" rel="noopener">Escribir por WhatsApp</a> &nbsp; <a href="mailto:INBIOTECHPERU@gmail.com">INBIOTECHPERU@gmail.com</a></p>';
+      d.innerHTML = '<p></p><p><a href="privacidad.html">Política de Privacidad</a></p><p><a class="btn" href="https://wa.me/51922226349" rel="noopener">Escribir por WhatsApp</a> &nbsp; <a href="mailto:INBIOTECHPERU@gmail.com">INBIOTECHPERU@gmail.com</a></p>';
       d.firstChild.textContent = x[2];
       f.replaceWith(d);
     }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 35 460 475" role="img" aria-label="INBIOTECH"><defs>
+<mask id="gapisotipooscuro" maskUnits="userSpaceOnUse" x="0" y="0" width="530" height="540"><rect width="530" height="540" fill="#fff"/>
+<line x1="75" y1="208" x2="215" y2="352" stroke="#000" stroke-width="112" stroke-linecap="round"/><rect x="100" y="337" width="240" height="106" fill="#000"/></mask>
+<mask id="holeisotipooscuro" maskUnits="userSpaceOnUse" x="0" y="0" width="530" height="540"><rect width="530" height="540" fill="#fff"/><circle cx="75" cy="208" r="17" fill="#000"/><circle cx="215" cy="352" r="22" fill="#000"/><circle cx="268" cy="80" r="15" fill="#000"/><circle cx="366" cy="162" r="8" fill="#000"/></mask></defs>
+<g mask="url(#holeisotipooscuro)" fill="#FFFFFF">
+<rect x="80" y="455" width="278" height="50" rx="9"/>
+<path d="M128 443 V396 Q128 350 218 350 Q308 350 308 400 V443 Z"/>
+<g mask="url(#gapisotipooscuro)"><line x1="268" y1="80" x2="135" y2="176" stroke="#FFFFFF" stroke-width="84" stroke-linecap="round"/></g>
+<line x1="75" y1="208" x2="215" y2="352" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round"/>
+<line x1="300" y1="92" x2="358" y2="148" stroke="#FFFFFF" stroke-width="38"/>
+<circle cx="366" cy="162" r="30"/>
+<path d="M352 178 L338 226 L374 264" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386 158 L436 150 L464 192" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g class="capsula"><rect x="378" y="200" width="90" height="188" rx="45" fill="#7CC4A3"/>
+<path d="M395 290 V250 a28 28 0 0 1 56 0 V290 Z" fill="#A9DCC4"/></g></svg>

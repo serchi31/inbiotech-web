@@ -5,7 +5,7 @@ window.INBIOTECH_CONFIG = {
   // registro sanitario vigente: muestra las secciones "Catálogo" y "Cotiza" (marcadas con data-operativa)
   // y retira el aviso de proceso de autorización (marcado con data-pendiente). Ver docs/web-formularios-y-publicacion.md
   OPERATIVA: false,
-  VERSION_CONSENTIMIENTO: "consentimiento-v2026-12-09",
+  VERSION_CONSENTIMIENTO: "consentimiento-v2026-12-09b",
   // Formulario de contacto -> hoja "Leads" del CRM (ver docs/web-formularios-y-publicacion.md)
   // Formato: https://docs.google.com/forms/d/e/<ID_DEL_FORMULARIO>/formResponse
   CONTACTO_URL: "",
