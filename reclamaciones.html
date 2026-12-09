@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libro de Reclamaciones | INBIOTECH S.A.C.</title>
+<meta name="description" content="Libro de Reclamaciones virtual de INBIOTECH S.A.C.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="index.html"><img src="img/logo-inbiotech-transparente.png" alt="INBIOTECH S.A.C."></a>
+<nav><a href="index.html#nosotros">Nosotros</a><a href="index.html#lineas">Líneas</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main class="doc"><div class="wrap">
+<h1>Libro de Reclamaciones virtual</h1>
+<p class="nota">Conforme a la Ley 29571 (Código de Protección y Defensa del Consumidor) y al Reglamento del Libro de Reclamaciones (D.S. 011-2011-PCM y modificatorias). Fecha: <span id="fecha-hoja"></span></p>
+<p><strong>INBIOTECH S.A.C.</strong> · RUC 20616296877 · Av. Santa Cruz 348, San Isidro, Lima.</p>
+<form id="form-reclamos">
+<h2 style="margin:0">1. Identificación del consumidor</h2>
+<div class="fila"><div><label for="r-nombre">Nombre y apellidos *</label><input type="text" id="r-nombre" name="nombre" required></div>
+<div><label for="r-domicilio">Domicilio *</label><input type="text" id="r-domicilio" name="domicilio" required></div></div>
+<div class="fila"><div><label for="r-tipoDoc">Tipo de documento *</label><select id="r-tipoDoc" name="tipoDoc"><option>DNI</option><option>CE</option><option>Pasaporte</option><option>RUC</option></select></div>
+<div><label for="r-numDoc">N.º de documento *</label><input type="text" id="r-numDoc" name="numDoc" required></div></div>
+<label class="chk"><input type="checkbox" name="menor" id="r-menor"> El reclamante es menor de edad (indicar datos del padre, madre o tutor en el detalle).</label>
+<div class="fila"><div><label for="r-telefono">Teléfono</label><input type="tel" id="r-telefono" name="telefono"></div>
+<div><label for="r-correo">Correo electrónico *</label><input type="email" id="r-correo" name="correo" required></div></div>
+<h2 style="margin:0">2. Bien o servicio contratado</h2>
+<div class="fila"><div><label for="r-bien">Descripción *</label><input type="text" id="r-bien" name="bien" required></div>
+<div><label for="r-monto">Monto reclamado (S/)</label><input type="text" id="r-monto" name="monto"></div></div>
+<h2 style="margin:0">3. Detalle de la reclamación o queja</h2>
+<div><label for="r-tipo">Tipo *</label><select id="r-tipo" name="tipo"><option>Reclamo (disconformidad con el producto o servicio)</option><option>Queja (disconformidad con la atención, sin relación al producto)</option></select></div>
+<div><label for="r-detalle">Detalle *</label><textarea id="r-detalle" name="detalle" rows="4" required></textarea></div>
+<div><label for="r-pedido">Pedido del consumidor *</label><textarea id="r-pedido" name="pedido" rows="2" required></textarea></div>
+<div class="hp" aria-hidden="true"><label>No llenar<input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+<p class="nota">Sus datos se tratarán únicamente para registrar y responder esta reclamación, en cumplimiento del Código de Protección y Defensa del Consumidor. Más información en la <a href="privacidad.html" target="_blank">Política de Privacidad</a>.</p>
+<p class="nota">La formulación del reclamo no impide acudir a otras vías de solución de controversias ni es requisito previo para interponer una denuncia ante INDECOPI. INBIOTECH responderá al correo indicado dentro del plazo legal.</p>
+<button class="btn" type="submit">Registrar reclamación</button>
+<div id="estado-reclamos" class="estado" role="status"></div>
+</form>
+<p><a href="index.html">&larr; Volver al inicio</a></p>
+</div></main>
+<footer><div class="wrap cols">
+<div><strong>INBIOTECH S.A.C.</strong> · RUC 20616296877<br>Av. Santa Cruz 348, San Isidro, Lima, Perú<br>
+<a href="tel:+51922226349">+51 922 226 349</a> · <a href="mailto:INBIOTECHPERU@gmail.com">INBIOTECHPERU@gmail.com</a><br>
+<a href="privacidad.html">Política de privacidad</a></div>
+<div><a class="libro" href="reclamaciones.html">&#128214; Libro de Reclamaciones</a><br><br>
+<span data-pendiente>INBIOTECH S.A.C. se encuentra en proceso de obtener las autorizaciones sanitarias de DIGEMID. Aún no comercializa productos.</span></div>
+</div></footer>
+<script src="js/config.js"></script>
+<script src="js/formularios.js"></script>
+</body></html>
