@@ -15,7 +15,7 @@
   ].forEach(function (x) {
     var f = document.getElementById(x[0]);
     if (f && !x[1]) {
-      var d = document.createElement('div'); d.className = 'card';
+      var d = document.createElement('div'); d.className = 'card vidrio';
       d.innerHTML = '<p></p><p><a href="privacidad.html">Política de Privacidad</a></p><p><a class="btn" href="https://wa.me/51922226349" rel="noopener">Escribir por WhatsApp</a> &nbsp; <a href="mailto:INBIOTECHPERU@gmail.com">INBIOTECHPERU@gmail.com</a></p>';
       d.firstChild.textContent = x[2];
       f.replaceWith(d);

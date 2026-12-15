@@ -8,9 +8,11 @@
 <meta name="theme-color" content="#112C4D">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="preload" href="css/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
+<div class="fondo" aria-hidden="true"><i class="mancha m1"></i><i class="mancha m2"></i><i class="mancha m3"></i></div>
 <a class="salto" href="#contenido">Saltar al contenido</a>
 <div class="estado-banda" data-pendiente><div class="wrap">INBIOTECH S.A.C. está en proceso de obtener las autorizaciones sanitarias de DIGEMID. Por ahora no comercializa productos.</div></div>
 <header class="top"><div class="wrap">
@@ -20,7 +22,7 @@
 <h1>Libro de Reclamaciones virtual</h1>
 <p class="nota">Conforme a la Ley 29571 (Código de Protección y Defensa del Consumidor) y al Reglamento del Libro de Reclamaciones (D.S. 011-2011-PCM y modificatorias). Fecha: <span id="fecha-hoja"></span></p>
 <p><strong>INBIOTECH S.A.C.</strong> · RUC 20616296877 · Av. Santa Cruz 348, San Isidro, Lima.</p>
-<form id="form-reclamos">
+<form id="form-reclamos" class="vidrio">
 <h2 style="margin:0">1. Identificación del consumidor</h2>
 <div class="fila"><div><label for="r-nombre">Nombre y apellidos *</label><input type="text" id="r-nombre" name="nombre" required></div>
 <div><label for="r-domicilio">Domicilio *</label><input type="text" id="r-domicilio" name="domicilio" required></div></div>
@@ -55,4 +57,5 @@
 </footer>
 <script src="js/config.js"></script>
 <script src="js/formularios.js"></script>
+<script src="js/efectos.js"></script>
 </body></html>
