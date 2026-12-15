@@ -17,10 +17,16 @@ h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700}
 h3{font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
 
 .estado-banda{background:var(--profundo);color:#cfe3d9;font-size:.9rem;padding:8px 0}
-header.top{background:rgba(255,255,255,.6);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid rgba(255,255,255,.7);box-shadow:0 1px 0 rgba(17,44,77,.08);position:sticky;top:0;z-index:20;transition:box-shadow .3s}
+header.top{background:rgba(255,255,255,.14);-webkit-backdrop-filter:saturate(200%) blur(12px);backdrop-filter:saturate(200%) blur(12px);border-bottom:1px solid rgba(255,255,255,.6);box-shadow:0 1px 0 rgba(17,44,77,.08);position:sticky;top:0;z-index:20;transition:box-shadow .3s}
 header.top.scroll{box-shadow:0 8px 30px rgba(17,44,77,.12)}
 header.top .marca img{transition:height .3s}
 header.top.scroll .marca img{height:50px}
+header.top .logo-osc{display:none}
+header.top.sobre-oscuro .logo-osc{display:block}
+header.top.sobre-oscuro .logo-cla{display:none}
+header.top.sobre-oscuro nav a:not(.nav-cta){color:#fff}
+header.top.sobre-oscuro .nav-cta{background:#fff;color:var(--tinta)}
+header.top.sobre-oscuro{border-bottom-color:rgba(255,255,255,.25)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
 .marca img{display:block;height:60px;width:auto}
 nav{display:flex;align-items:center;gap:26px}
@@ -33,7 +39,7 @@ nav a:hover{text-decoration:underline}
 .btn:hover{background:var(--salvia-osc);border-color:var(--salvia-osc)}
 .btn{transition:transform .2s,background .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(17,44,77,.22)}
-.btn-sec{background:rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--tinta)}
+.btn-sec{background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--tinta)}
 .btn-sec:hover{color:#fff}
 
 /* Fondo: manchas de color que se desplazan lento (para que el vidrio tenga qué refractar) y grano */
@@ -47,15 +53,15 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 
 /* Vidrio líquido (criterios de xenitv1/liquid-glass-skill, MIT): fondo translúcido, desenfoque con saturación,
    borde de luz desigual (más claro arriba a la izquierda) y brillo que sigue al cursor. */
-.vidrio{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.34),rgba(255,255,255,.10));-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 10px 34px rgba(17,44,77,.12),0 1px 3px rgba(17,44,77,.08);isolation:isolate;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-.vidrio::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(255,255,255,.18) 40%,rgba(255,255,255,.5) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.vidrio{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.02));-webkit-backdrop-filter:saturate(200%) blur(9px);backdrop-filter:saturate(200%) blur(9px);box-shadow:0 10px 34px rgba(17,44,77,.12),0 1px 3px rgba(17,44,77,.08);isolation:isolate;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.vidrio::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(135deg,rgba(255,255,255,1),rgba(255,255,255,.25) 40%,rgba(255,255,255,.7) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .vidrio::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(240px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.55),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:-1}
 .vidrio:hover::after{opacity:1}
 .vidrio:hover:not(form){transform:translateY(-4px);box-shadow:0 18px 44px rgba(17,44,77,.16),0 1px 3px rgba(17,44,77,.08)}
-.vidrio-oscuro{background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.02));box-shadow:0 14px 40px rgba(0,0,0,.28)}
+.vidrio-oscuro{background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,0));box-shadow:0 14px 40px rgba(0,0,0,.28)}
 .vidrio-oscuro::before{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.06) 40%,rgba(255,255,255,.25) 100%)}
 .vidrio-oscuro::after{background:radial-gradient(240px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.22),transparent 65%)}
-.vidrio-chip{display:block;width:fit-content;max-width:100%;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.vidrio-chip{display:block;width:fit-content;max-width:100%;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
 input[type=text],input[type=email],input[type=tel],select,textarea{transition:box-shadow .2s,border-color .2s}
 input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px rgba(92,159,130,.25)}
 
@@ -114,7 +120,7 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px rgba(92,159,130,.25
 form{display:grid;gap:16px;border-radius:24px;padding:32px}
 .fila{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 label{display:block;font-weight:600;font-size:.95rem;margin-bottom:5px}
-input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:12px 14px;border:1.5px solid #9fb5aa;border-radius:10px;font:inherit;background:#fff;color:var(--texto)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:12px 14px;border:1.5px solid #9fb5aa;border-radius:10px;font:inherit;background:rgba(255,255,255,.7);color:var(--texto)}
 .chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:.92rem;margin:0}
 .chk input{margin-top:5px;flex:none;width:18px;height:18px;accent-color:var(--tinta)}
 .hp{position:absolute;left:-9999px;height:0;overflow:hidden}

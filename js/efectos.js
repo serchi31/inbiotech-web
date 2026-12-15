@@ -19,7 +19,11 @@
   });
   var h = document.querySelector('header.top');
   if (h) {
-    var f = function () { h.classList.toggle('scroll', window.scrollY > 10); };
+    var osc = document.getElementById('valores');
+    var f = function () {
+      h.classList.toggle('scroll', window.scrollY > 10);
+      if (osc) { var r = osc.getBoundingClientRect(), y = h.offsetHeight / 2; h.classList.toggle('sobre-oscuro', r.top < y && r.bottom > y); }
+    };
     window.addEventListener('scroll', f, { passive: true }); f();
   }
 })();
